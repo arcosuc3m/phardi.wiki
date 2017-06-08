@@ -13,7 +13,7 @@ wget https://zenodo.org/record/258764/files/bvals\\
 wget https://zenodo.org/record/258764/files/bvecs\\
 wget https://zenodo.org/record/258764/files/data.nii\\
 wget https://zenodo.org/record/258764/files/nodif_brain_mask.nii
-
+```
 
 ## Download and compile pHARDI 
 
